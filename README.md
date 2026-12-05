@@ -42,8 +42,8 @@ This project utilizes the following technologies, each licensed by their respect
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yasinmusani/oracle-ai-vector-search.git
-cd oracle-ai-vector-search
+git clone https://github.com/yasinmusani/oracle_ai_vector_search.git
+cd oracle_ai_vector_search
 ```
 
 ### 2. Create and Activate Python Environment (Optional but Recommended)
